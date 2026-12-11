@@ -209,7 +209,8 @@ class Bootstrapper extends Base
             },
         ]);
         $ok = curl_exec($ch);
-        curl_close($ch);
+        // Free the handle before closing its output file (curl_close() is deprecated in PHP 8.5).
+        unset($ch);
         fclose($out);
         if ($ok === true && $written > 0) {
             return;
