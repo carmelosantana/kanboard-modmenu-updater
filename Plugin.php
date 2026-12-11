@@ -39,7 +39,7 @@ class Plugin extends Base
 
     public function getPluginVersion(): string
     {
-        return '1.0.2';
+        return '1.0.3';
     }
 
     public function getCompatibleVersion(): string

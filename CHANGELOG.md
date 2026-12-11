@@ -5,6 +5,11 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## 1.0.3 — 2026-12-11
+
+- Removed a PHP 8.5 deprecation (`curl_close`).
+- The settings sidebar marks ModMenu Updater as the current page.
+
 ## 1.0.2 — 2026-11-25
 ### Security
 - The ModMenu archive downloads over https only, redirects included, and stops at 50 MB instead of being buffered whole.
